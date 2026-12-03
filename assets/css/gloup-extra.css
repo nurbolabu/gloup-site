@@ -44,3 +44,6 @@
 .g-idx{position:absolute;top:22px;right:26px;font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.18)}
 @media (hover:none){.g-card{transform:none!important}}
 @media (prefers-reduced-motion:reduce){.g-icon{animation:none}.g-card{transform:none!important}}
+
+/* заголовок первого экрана стал h1 для SEO: убираем браузерные отступы, оформление — от Tilda */
+h1.tn-atom{margin:0;font-weight:inherit}
